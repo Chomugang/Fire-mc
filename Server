@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshx7 Network</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top, #1a1a1a, #000000);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Floating particles */
+    .particles span {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: #00ffcc;
+      animation: float 10s linear infinite;
+      opacity: 0.6;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh); opacity: 0; }
+    }
+
+    .container {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #00ffcc;
+      text-shadow: 0 0 15px #00ffcc;
+    }
+
+    .subtitle {
+      opacity: 0.7;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(0,255,204,0.3);
+      border-radius: 20px;
+      padding: 25px;
+      max-width: 350px;
+      margin: auto;
+      box-shadow: 0 0 30px rgba(0,255,204,0.2);
+    }
+
+    .rank {
+      font-size: 26px;
+      color: gold;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px gold;
+    }
+
+    .price {
+      font-size: 20px;
+      margin: 15px 0;
+      color: #00ffcc;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      background: #00ffcc;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #00e6b8;
+    }
+
+    .join-btn {
+      margin-top: 40px;
+      background: #5865F2;
+      color: white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Particles -->
+  <div class="particles" id="particles"></div>
+
+  <div class="container">
+    <h1>AKSHX7 SMP</h1>
+    <p class="subtitle">Join the server • Dominate • Become a Promoter</p>
+
+    <div class="card">
+      <div class="rank">Brand Promoter</div>
+      <p>Promote the server and get exclusive perks:</p>
+      <ul style="text-align:left;">
+        <li>Custom tag in chat</li>
+        <li>Special permissions</li>
+        <li>Shoutouts & recognition</li>
+      </ul>
+
+      <div class="price">₹199</div>
+
+      <button onclick="buyRank()">Buy Rank</button>
+    </div>
+
+    <button class="join-btn" onclick="joinDiscord()">Join Discord</button>
+  </div>
+
+  <script>
+    // Generate particles
+    const container = document.getElementById("particles");
+    for (let i = 0; i < 40; i++) {
+      let span = document.createElement("span");
+      span.style.left = Math.random() * 100 + "vw";
+      span.style.animationDuration = (5 + Math.random() * 5) + "s";
+      container.appendChild(span);
+    }
+
+    function joinDiscord() {
+      window.location.href = "https://discord.gg/firemc";
+    }
+
+    function buyRank() {
+      alert("Contact akshx7_1 on Discord to buy Brand Promoter rank!");
+      window.location.href = "https://discord.gg/YOUR-LINK";
+    }
+  </script>
+
+</body>
+</html>
